@@ -37,30 +37,15 @@ macOSの場合は
 /Users/（ユーザ名）/Library/Application Support/Google/Chrome/Default/Extensions/ophjlpahpchlmihnnnihgmmeilfjmjjc
 </pre>
 
-を選択してください。
+を選択して「拡張機能をパッケージ化」をクリックしてください。
 
 ![インストール](img/install_app_7.png)
 
-「拡張機能をパッケージ化」をクリックしてください。
+パッケージ化が完了すると、ダイアログが表示されます。
 
 ![インストール](img/install_app_8.png)
 
-
-
-次に、Google Chromeのメニューでウィンドウ→拡張機能を選択し、がインストールされているフォルダを特定する
-OSXの場合
-~/Library/Application\ Support/Google/Chrome/Default/Extensions
-Chromeのアドレスバーに下記を入力して拡張機能画面を表示
-
-chrome://extensions/
-画面右上の デベロッパーモード チェックをONにすると各拡張機能のIDが表示されるので、FireMobileSimulatorのID（mkihbloiacgiofaejgagokalpeflnmbe）を覚えておく
-拡張機能のパッケージ化... ボタンを押下
-拡張機能のルート ディレクトリで、FireMobileSimulatorがインストールされたディレクトリを選択し 拡張機能のパッケージ化 ボタンを押下
-拡張機能のルート ディレクトリ: /Users/<ユーザ名>/Library/Application Support/Google/Chrome/Default/Extensions/mkihbloiacgiofaejgagokalpeflnmbe/<バージョン名>
-秘密鍵ファイル（省略可能）: 空欄
-しばらくすると *.crx が作成される
-
-パッケージ化後、[アドオン設定](2.アドオン設定#crxファイルのパス)でcrxファイルのパスを設定してください。
+ダイアログに表示されているcrxファイルのパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)に設定してください。
 
 ### Kodi起動時のLINEログイン
 
