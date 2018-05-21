@@ -17,19 +17,17 @@ Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore
 
 ![インストール](img/install_app_3.png)
 
-Google Chromeのメニューでウィンドウ→拡張機能を選択しださい。
+Google Chromeのメニューでウィンドウ→拡張機能を選択してください。
 
 ![インストール](img/install_app_4.png)
 
-Google Chromeのメニューでウィンドウ→拡張機能を選択しださい。
+画面右上のスイッチでデベロッパーモードをオンにしてください。
 
 ![インストール](img/install_app_5.png)
 
-画面右上のスイッチでデベロッパーモードをオンにしてください。
+画面上部の「拡張機能をパッケージ化」をクリックしてください。
 
 ![インストール](img/install_app_6.png)
-
-画面上部の「拡張機能をパッケージ化」をクリックしてください。
 
 ![インストール](img/install_app_7.png)
 
