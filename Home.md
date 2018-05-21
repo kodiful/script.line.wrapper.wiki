@@ -29,14 +29,15 @@ Google Chromeのメニューでウィンドウ→拡張機能を選択してく�
 
 ![インストール](img/install_app_6.png)
 
-「拡張機能のルートディレクトリ」を選択してください。
-「閲覧」をクリックして表示されるダイアログで、macOSの場合は
+「閲覧」をクリックして表示されるダイアログで「拡張機能のルートディレクトリ」を選択してください。
+macOSの場合は
 
 <pre>
 /Users/（ユーザ名）/Library/Application Support/Google/Chrome/Default/Extensions/ophjlpahpchlmihnnnihgmmeilfjmjjc
 </pre>
 
-を選択して「拡張機能をパッケージ化」をクリックしてください。
+を選択します。
+選択した後「拡張機能をパッケージ化」をクリックしてください。
 
 ![インストール](img/install_app_7.png)
 
