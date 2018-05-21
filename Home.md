@@ -9,7 +9,7 @@
 
 ### LINEアプリのインストールとパッケージ化
 
-Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEアプリをGoogle Chromeへ追加してください。
+Google Chromeで、Chromeウェブストアから、[LINEアプリ](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)をGoogle Chromeへ追加してください。
 
 ![インストール](img/install_app_1.png)
 
