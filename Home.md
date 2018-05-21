@@ -1,21 +1,54 @@
 ## Kodiアドオン：LINEアプリラッパー
 
-外部プログラムとして設定したChromeDriverを介してGoogle Chrome（ウェブブラウザ）をコントロールすることで、ウェブのコンテンツやサービスを利用するためのアドオンです。
+Chromeアプリ外部プログラムとして設定したChromeDriverを介してGoogle Chrome（ウェブブラウザ）をコントロールすることで、ウェブのコンテンツやサービスを利用するためのアドオンです。
 他のKodiアドオンとの接続については[API仕様](API仕様)をご覧ください。
 
 ### 外部プログラムのインストール
 
 事前に[Google Chrome](https://www.google.com/chrome/)、[ChromeDriver](http://chromedriver.chromium.org/downloads)をインストールしてください。
-インストール後、[アドオン設定](5.アドオン設定#chromedriverのパス)でChromeDriverのパスを設定してください。
+インストール後、[アドオン設定](2.アドオン設定#chromedriverのパス)でChromeDriverのパスを設定してください。
 
-ウェブページから抽出したテキストを音声合成してWAVファイルとして出力する場合は、[音声合成ハンドラ](http://kodiful.com/tts/)をインストールしてください。
+### Chromeウェブアプリのインストールとパッケージ化
+
+![インストール](img/install_1.png)
+
+![インストール](img/install_2.png)
+
+![インストール](img/install_3.png)
+
+![インストール](img/install_4.png)
+
+![インストール](img/install_5.png)
+
+![インストール](img/install_6.png)
+
+![インストール](img/install_7.png)
+
+![インストール](img/install_8.png)
+
+Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEのChromeウェブアプリをGoogle Chromeへ追加してください。
+
+次に、Google Chromeのメニューでウィンドウ→拡張機能を選択し、がインストールされているフォルダを特定する
+OSXの場合
+~/Library/Application\ Support/Google/Chrome/Default/Extensions
+Chromeのアドレスバーに下記を入力して拡張機能画面を表示
+
+chrome://extensions/
+画面右上の デベロッパーモード チェックをONにすると各拡張機能のIDが表示されるので、FireMobileSimulatorのID（mkihbloiacgiofaejgagokalpeflnmbe）を覚えておく
+拡張機能のパッケージ化... ボタンを押下
+拡張機能のルート ディレクトリで、FireMobileSimulatorがインストールされたディレクトリを選択し 拡張機能のパッケージ化 ボタンを押下
+拡張機能のルート ディレクトリ: /Users/<ユーザ名>/Library/Application Support/Google/Chrome/Default/Extensions/mkihbloiacgiofaejgagokalpeflnmbe/<バージョン名>
+秘密鍵ファイル（省略可能）: 空欄
+しばらくすると *.crx が作成される
+
+パッケージ化後、[アドオン設定](2.アドオン設定#crxファイルのパス)でcrxファイルのパスを設定してください。
 
 ### Kodi起動時のLINEログイン
 
-Kodi起動時に、Kodi画面にLINEへのログインを促す通知が表示されます。
+Kodi起動時に、Kodi画面にLINEアプリの本人確認のための認証番号が通知されます。
 
-![ログイン通知](img/login_notify.png)
+![認証番号通知](img/login_notify.png)
 
-LINEアプリを起動して、表示されるログイン画面で、通知されたパスコードを入力してください。
+LINEアプリを起動して、表示される本人確認画面で、通知された認証番号を入力してください。
 
-![パスコード入力](img/login_app.png)
+![認証番号入力](img/login_app.png)
