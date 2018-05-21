@@ -10,21 +10,21 @@ Chromeアプリ外部プログラムとして設定したChromeDriverを介し�
 
 ### Chromeウェブアプリのインストールとパッケージ化
 
-![インストール](img/install_1.png)
+![インストール](img/install_app_1.png)
 
-![インストール](img/install_2.png)
+![インストール](img/install_app_2.png)
 
-![インストール](img/install_3.png)
+![インストール](img/install_app_3.png)
 
-![インストール](img/install_4.png)
+![インストール](img/install_app_4.png)
 
-![インストール](img/install_5.png)
+![インストール](img/install_app_5.png)
 
-![インストール](img/install_6.png)
+![インストール](img/install_app_6.png)
 
-![インストール](img/install_7.png)
+![インストール](img/install_app_7.png)
 
-![インストール](img/install_8.png)
+![インストール](img/install_app_8.png)
 
 Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEのChromeウェブアプリをGoogle Chromeへ追加してください。
 
