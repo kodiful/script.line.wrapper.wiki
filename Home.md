@@ -7,7 +7,7 @@ Chromeアプリ外部プログラムとして設定したChromeDriverを介し�
 事前に[Google Chrome](https://www.google.com/chrome/)、[ChromeDriver](http://chromedriver.chromium.org/downloads)をインストールしてください。
 インストール後、[アドオン設定](2.アドオン設定#chromedriverのパス)でChromeDriverのパスを設定してください。
 
-### Chromeウェブアプリのインストールとパッケージ化
+### LINEアプリ（Chromeウェブアプリ）のインストールとパッケージ化
 
 Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEアプリをGoogle Chromeへ追加してください。
 
