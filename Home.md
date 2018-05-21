@@ -30,8 +30,7 @@ Google Chromeのメニューでウィンドウ→拡張機能を選択してく�
 ![インストール](img/install_app_6.png)
 
 「拡張機能のルートディレクトリ」を選択してください。
-「閲覧」をクリックすると選択ダイアログが表示されます。
-macOSの場合は
+「閲覧」をクリックして表示されるダイアログで、macOSの場合は
 
 <pre>
 /Users/（ユーザ名）/Library/Application Support/Google/Chrome/Default/Extensions/ophjlpahpchlmihnnnihgmmeilfjmjjc
