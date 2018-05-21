@@ -1,7 +1,6 @@
 ## Kodiアドオン：LINEアプリラッパー
 
 Chromeアプリ外部プログラムとして設定したChromeDriverを介してGoogle Chrome（ウェブブラウザ）をコントロールすることで、ウェブのコンテンツやサービスを利用するためのアドオンです。
-他のKodiアドオンとの接続については[API仕様](API仕様)をご覧ください。
 
 ### 外部プログラムのインストール
 
@@ -10,23 +9,33 @@ Chromeアプリ外部プログラムとして設定したChromeDriverを介し�
 
 ### Chromeウェブアプリのインストールとパッケージ化
 
+Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEアプリをGoogle Chromeへ追加してください。
+
 ![インストール](img/install_app_1.png)
 
 ![インストール](img/install_app_2.png)
 
 ![インストール](img/install_app_3.png)
 
+Google Chromeのメニューでウィンドウ→拡張機能を選択しださい。
+
 ![インストール](img/install_app_4.png)
+
+Google Chromeのメニューでウィンドウ→拡張機能を選択しださい。
 
 ![インストール](img/install_app_5.png)
 
+画面右上のスイッチでデベロッパーモードをオンにしてください。
+
 ![インストール](img/install_app_6.png)
+
+画面上部の「拡張機能をパッケージ化」をクリックしてください。
 
 ![インストール](img/install_app_7.png)
 
 ![インストール](img/install_app_8.png)
 
-Google Chromeで、[Chromeウェブストア](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)から、LINEのChromeウェブアプリをGoogle Chromeへ追加してください。
+
 
 次に、Google Chromeのメニューでウィンドウ→拡張機能を選択し、がインストールされているフォルダを特定する
 OSXの場合
