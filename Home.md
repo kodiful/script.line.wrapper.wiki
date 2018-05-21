@@ -17,7 +17,7 @@ Google Chromeで、Chromeウェブストアから、[LINEアプリ](https://chro
 
 ![インストール](img/install_app_3.png)
 
-Google Chromeのメニューでウィンドウ→拡張機能を選択してください。
+Google Chromeのメニューからウィンドウ→拡張機能を選択してください。
 
 ![インストール](img/install_app_4.png)
 
