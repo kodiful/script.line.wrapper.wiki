@@ -41,6 +41,8 @@ macOSの場合は
 
 ![インストール](img/install_app_7.png)
 
+「拡張機能をパッケージ化」をクリックしてください。
+
 ![インストール](img/install_app_8.png)
 
 
