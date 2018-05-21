@@ -2,7 +2,7 @@
 
 外部プログラムとして設定したChromeDriverを介して、LINEアプリ（Chromeウェブアプリ）を操作することで、LINEメッセージを送受信するアドオンです。
 
-LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful.com/line/)を提供していますが、LINE Notifyハンドラがサポートするメッセージ送信に加えて、LINEアプリラッパーはメッセージ受信をサポートします。
+LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful.com/line/)を提供していますが、LINEアプリラッパーはメッセージ送信に加えてメッセージ受信をサポートします。
 
 ### 外部プログラムのインストール
 
