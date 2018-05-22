@@ -12,7 +12,7 @@ LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful
 インストール後、[アドオン設定](2.アドオン設定#chromedriverのパス)でChromeDriverのパスを設定してください。
 
 さらに、Google Chromeで、Chromeウェブストアから[LINEアプリ](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)をGoogle Chromeへ追加してください。
-LINEアプリを追加した後、[こちら](3.LINEアプリのパッケージ化)にしたがって、LINEアプリをパッケージ化してcrxファイルのパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)のcrxファイルのパスとして設定してください。
+LINEアプリを追加した後、[こちら](3.LINEアプリのパッケージ化)にしたがってLINEアプリをパッケージ化し、crxファイルのパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)のcrxファイルのパスとして設定してください。
 
 ### Kodi起動時のLINEログイン
 
