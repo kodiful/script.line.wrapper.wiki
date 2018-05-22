@@ -14,9 +14,9 @@ LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful
 さらに、Google Chromeで、Chromeウェブストアから[LINEアプリ](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)をGoogle Chromeへ追加してください。
 LINEアプリを追加した後、[こちら](3.LINEアプリのパッケージ化)にしたがってLINEアプリをパッケージ化し、crxファイルのパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)のcrxファイルのパスとして設定してください。
 
-### Kodi起動時のLINEログイン
+### LINEログイン
 
-Kodi起動時に、Kodi画面にLINEアプリの本人確認のための認証番号が通知されます。
+初期設定後、アドオンを初めて起動した時、およびKodi起動時に、Kodi画面にLINEアプリの本人確認のための認証番号が通知されます。
 
 ![認証番号通知](img/login_notify.png)
 
