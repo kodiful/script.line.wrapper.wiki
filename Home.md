@@ -11,45 +11,13 @@ LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful
 事前に[Google Chrome](https://www.google.com/chrome/)、[ChromeDriver](http://chromedriver.chromium.org/downloads)をインストールしてください。
 インストール後、[アドオン設定](2.アドオン設定#chromedriverのパス)でChromeDriverのパスを設定してください。
 
-### LINEアプリのインストールとパッケージ化
+### LINEアプリのインストール
 
 Google Chromeで、Chromeウェブストアから、[LINEアプリ](https://chrome.google.com/webstore/detail/line/ophjlpahpchlmihnnnihgmmeilfjmjjc)をGoogle Chromeへ追加してください。
 
-![インストール](img/install_app_1.png)
+### LINEアプリのパッケージ化
 
-![インストール](img/install_app_2.png)
-
-![インストール](img/install_app_3.png)
-
-Google Chromeのメニューからウィンドウ→拡張機能を選択してください。
-
-![インストール](img/install_app_4.png)
-
-画面右上のスイッチでデベロッパーモードをオンにしてください。
-
-![インストール](img/install_app_5.png)
-
-画面上部の「拡張機能をパッケージ化」をクリックしてください。
-
-![インストール](img/install_app_6.png)
-
-「閲覧」をクリックして表示されるダイアログで「拡張機能のルートディレクトリ」を選択してください。
-macOSの場合は
-
-<pre>
-/Users/（ユーザ名）/Library/Application Support/Google/Chrome/Default/Extensions/ophjlpahpchlmihnnnihgmmeilfjmjjc
-</pre>
-
-を選択します。
-選択した後「拡張機能をパッケージ化」をクリックしてください。
-
-![インストール](img/install_app_7.png)
-
-パッケージ化が完了すると、ダイアログが表示されます。
-
-![インストール](img/install_app_8.png)
-
-ダイアログに表示されている拡張機能（crxファイル）のパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)のcrxファイルのパスとして設定してください。
+[こちら](3.LINEアプリのパッケージ化)にしたがって、LINEアプリをパッケージ化して、crxファイルのパスを、[アドオン設定](2.アドオン設定#crxファイルのパス)のcrxファイルのパスとして設定してください。
 
 ### Kodi起動時のLINEログイン
 
