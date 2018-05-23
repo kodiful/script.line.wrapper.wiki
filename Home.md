@@ -1,7 +1,7 @@
 ## Kodiアドオン：LINEアプリラッパー
 
 外部プログラムとして設定したChromeDriverを介してLINEアプリ（Chromeアプリ）を操作し、LINEメッセージを送受信するアドオンです。
-Chromeアプリはバックグラウンドで動作させることができないため、LINEログイン時にGoogle Chromeがフォアグラウンドで起動します。
+Chromeアプリはバックグラウンドで動作させることができないため、LINEログイン時に、Kodi画面とは別にGoogle Chromeのウィンドウが開き、その上でLINEアプリが動作します。
 
 LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful.com/line/)を提供していますが、LINEアプリラッパーはメッセージ送信に加えてメッセージ受信をサポートします。
 一方、LINE Notifyハンドラは外部プログラムを使用しないために動きが軽快です。
