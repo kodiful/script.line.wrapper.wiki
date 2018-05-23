@@ -2,6 +2,8 @@
 
 外部プログラムとして設定したChromeDriverを介して、LINEアプリ（Chromeアプリ）を操作し、LINEメッセージを送受信するアドオンです。
 
+Chromeアプリはバックグラウンドで動作させることができないため、LINEログイン時に自動的にGoogle Chromeが起動します。
+
 LINEと連携するアドオンとして[LINE Notifyハンドラ](http://kodiful.com/line/)を提供していますが、LINEアプリラッパーはメッセージ送信に加えてメッセージ受信をサポートします。
 一方、LINE Notifyハンドラは外部プログラムを使用しないために動きが軽快です。
 もっぱら送信を目的とする場合は、LINE Notifyハンドラをご利用ください。
